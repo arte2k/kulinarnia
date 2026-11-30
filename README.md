@@ -26,4 +26,4 @@ Każdy wypiek (wykonanie) ma własny folder z datą, w którym są notatki i zdj
   - wykonania: [2026-11-20](przepisy/poledwiczka-z-indyka/wykonania/2026-11-20/notatki.md)
 - [Polędwica wieprzowa z jabłkami, gruszką i warzywami](przepisy/poledwica-wieprzowa-z-jablkami/przepis.md)
   - wykonania: [2026-11-26](przepisy/poledwica-wieprzowa-z-jablkami/wykonania/2026-11-26/notatki.md)
-- [Wołowina duszona w żeliwnym garnku z warzywami](przepisy/wolowina-duszona-z-zeliwnego-garnka/przepis.md)
+- [Rozbratel duszony z marchewką i cukinią](przepisy/rozbratel-duszony-z-marchewka-i-cukinia/przepis.md)
