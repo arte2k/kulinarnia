@@ -27,3 +27,5 @@ Każdy wypiek (wykonanie) ma własny folder z datą, w którym są notatki i zdj
 - [Polędwica wieprzowa z jabłkami, gruszką i warzywami](przepisy/poledwica-wieprzowa-z-jablkami/przepis.md)
   - wykonania: [2026-11-26](przepisy/poledwica-wieprzowa-z-jablkami/wykonania/2026-11-26/notatki.md)
 - [Rozbratel duszony z marchewką i cukinią](przepisy/rozbratel-duszony-z-marchewka-i-cukinia/przepis.md)
+- [Racuchy drożdżowe](przepisy/racuchy-drozdzowe/przepis.md)
+  - wykonania: [2026-12-02](przepisy/racuchy-drozdzowe/wykonania/2026-12-02/notatki.md)
