@@ -1,6 +1,6 @@
 # Racuchy drożdżowe
 
-Puszyste racuchy na drożdżach, z jabłkami lub bez, ok. 20 sztuk. Ciasto wyrabiane w KitchenAidzie.
+Puszyste racuchy na drożdżach, z jabłkami lub bez. Wychodzi ok. 8 dużych racuchów albo 15–20 mniejszych (z 375 g mąki wyszło 6 dużych). Ciasto wyrabiane w KitchenAidzie.
 
 **Czas łączny:** ok. 1 h 30 min (ok. 10 min przygotowania, ok. 60 min wyrastania, ok. 20 min smażenia).
 
