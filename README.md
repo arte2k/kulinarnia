@@ -16,6 +16,16 @@ przepisy/
 
 Każdy wypiek (wykonanie) ma własny folder z datą, w którym są notatki i zdjęcia.
 
+## Sprzęt w kuchni
+
+Przepisy uwzględniają ten sprzęt:
+
+- robot kuchenny KitchenAid (hak do ciasta, mieszadło płaskie, rózga)
+- przystawka do mielenia mięsa do KitchenAida
+- blender Vitamix
+- piekarnik z trybami góra-dół, termoobieg i grill (turbo grill); przy pieczeniu zawsze podany jest tryb i temperatura
+- garnek żeliwny
+
 ## Przepisy
 
 - [Ciasto jabłkowe](przepisy/ciasto-jablkowe/przepis.md)
@@ -29,3 +39,4 @@ Każdy wypiek (wykonanie) ma własny folder z datą, w którym są notatki i zdj
 - [Rozbratel duszony z marchewką i cukinią](przepisy/rozbratel-duszony-z-marchewka-i-cukinia/przepis.md)
 - [Racuchy drożdżowe](przepisy/racuchy-drozdzowe/przepis.md)
   - wykonania: [2026-12-02](przepisy/racuchy-drozdzowe/wykonania/2026-12-02/notatki.md)
+- [Chałka maślana z tangzhong](przepisy/chalka-maslana-z-tangzhong/przepis.md)
