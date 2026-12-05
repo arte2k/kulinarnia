@@ -10,11 +10,11 @@ Oryginalny przepis był na ok. 700 g mięsa (naczynie ok. 20×30 cm, 4–6 osób
 
 ### Puree
 
-- żółte ziemniaki: 400 g
-- śmietanka 30%: 35 ml
-- masło: 30 g
-- żółtko: 1
-- parmezan, starty: ok. 15–20 g
+- żółte ziemniaki: 600 g (sprawdzone: 400 g to za mało na wierzch naczynia 20×20 cm)
+- śmietanka 30%: 50 ml
+- masło: 45 g
+- żółtka: 2 małe albo 1 duże
+- parmezan, starty: ok. 25–30 g
 - sól i pieprz
 
 ### Farsz
@@ -34,7 +34,7 @@ Oryginalny przepis był na ok. 700 g mięsa (naczynie ok. 20×30 cm, 4–6 osób
 ## Wykonanie
 
 1. **Mięso:** jeśli mielisz je sam, przepuść schłodzony kawałek wołowiny (np. łopatkę) przez przystawkę do mielenia KitchenAida na średnim sitku.
-2. **Ziemniaki:** obierz, gotuj w osolonej wodzie ok. 20 min do miękkości, odcedź i dobrze odparuj. Utrzyj je w KitchenAidzie mieszadłem płaskim (nie hakiem) z masłem i ciepłą śmietanką. Na końcu dodaj żółtko, połowę parmezanu, sól i pieprz. Nie rób puree w Vitamixie, bo wyjdzie klejące.
+2. **Ziemniaki:** obierz, gotuj w osolonej wodzie ok. 20 min do miękkości, odcedź i dobrze odparuj. Utrzyj je w KitchenAidzie mieszadłem płaskim (nie hakiem) z masłem i ciepłą śmietanką. Na końcu dodaj żółtka, połowę parmezanu, sól i pieprz. Nie rób puree w Vitamixie, bo wyjdzie klejące.
 3. **Farsz:** rozgrzej oliwę i zrumień mięso na dużym ogniu przez ok. 5 min. Dodaj marchew, cebulę i czosnek, smaż 5 min. Wmieszaj koncentrat i smaż 1 min. Wlej wino i zredukuj o połowę. Dodaj bulion, Worcestershire i zioła, potem duś 8–10 min, aż farsz będzie gęsty. Dopraw solą i pieprzem.
 4. **Pieczenie:** nagrzej piekarnik do 200°C (góra-dół). Przełóż farsz do naczynia, rozsmaruj na nim puree, porysuj widelcem i posyp resztą parmezanu. Piecz 15–20 min, a na ostatnie 2–3 min przełącz na grill, żeby zrumienić wierzch.
 5. Odstaw na 10 min przed krojeniem.
