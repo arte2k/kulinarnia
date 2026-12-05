@@ -40,3 +40,4 @@ Przepisy uwzględniają ten sprzęt:
 - [Racuchy drożdżowe](przepisy/racuchy-drozdzowe/przepis.md)
   - wykonania: [2026-12-02](przepisy/racuchy-drozdzowe/wykonania/2026-12-02/notatki.md)
 - [Chałka maślana z tangzhong](przepisy/chalka-maslana-z-tangzhong/przepis.md)
+- [Zapiekanka pasterska (shepherd's pie)](przepisy/zapiekanka-pasterska/przepis.md)
