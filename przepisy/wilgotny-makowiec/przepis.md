@@ -45,7 +45,7 @@ Drożdżowe ciasto i dużo soczystego maku, z miodem i skórką pomarańczową. 
 - Sekret wilgotności: mak parzony i mielony kilka razy, sporo masła i miodu, papier do pieczenia i krótkie pieczenie.
 - Makowiec najlepszy na drugi dzień. Przechowuj zawinięty w folię.
 - Dla wygody można użyć 2 puszek gotowej masy makowej, dodając masło i białka.
-- Kroj ostrym, ząbkowanym nożem, najlepiej na zimno i następnego dnia. Ciepły makowiec rozpada się najbardziej.
+- Krój ostrym, ząbkowanym nożem, najlepiej na zimno i następnego dnia. Ciepły makowiec rozpada się najbardziej.
 
 ## Połowa porcji (1 rolada)
 
@@ -67,4 +67,4 @@ Pierwszy wypiek (pół porcji, wg wcześniejszej wersji: smażenie 10 min, 175°
 ### Jak ratować
 
 - **Masa za sucha, jeszcze przed zwinięciem:** wmieszaj 2–3 łyżki ciepłego mleka i 1 łyżkę miodu albo 1–2 łyżki roztopionego masła. Możesz też dodać 1 jajko lub dodatkowe ubite białko.
-- **Makowiec już upieczony i suchy:** zagotuj 50 ml mleka z 1 łyżką miodu i 1 łyżką masła. Jeszcze ciepły makowiec nakłuj wykałaczką, posmaruj syropem wierzch i boki, zawiń szczelnie w folię i odstaw na kilka godzin. Skórka zmięknie, a mak trochę się zwiąże. Kroj na zimno ząbkowanym nożem, a całość możesz polać gęstym lukrem lub czekoladą, żeby trzymała się w całości.
+- **Makowiec już upieczony i suchy:** zagotuj 50 ml mleka z 1 łyżką miodu i 1 łyżką masła. Jeszcze ciepły makowiec nakłuj wykałaczką, posmaruj syropem wierzch i boki, zawiń szczelnie w folię i odstaw na kilka godzin. Skórka zmięknie, a mak trochę się zwiąże. Krój na zimno ząbkowanym nożem, a całość możesz polać gęstym lukrem lub czekoladą, żeby trzymała się w całości.
