@@ -31,8 +31,8 @@ Drożdżowe ciasto i dużo soczystego maku, z miodem i skórką pomarańczową. 
 ## Wykonanie
 
 1. **Sparz mak:** zagotuj 600 ml mleka, wsyp 400 g maku i gotuj na małym ogniu ok. 20 min, aż wchłonie płyn. Odcedzaj krótko przez gęste sito (kilka minut), nie wyciskaj i nie odsączaj do sucha. Mak ma zostać wilgotny.
-2. **Zmiel mak (KitchenAid, przystawka do mielenia):** zmiel mak 2–3 razy przez najdrobniejsze sitko. Im drobniej, tym bardziej wilgotna masa.
-3. **Przygotuj masę:** na patelni roztop 70 g masła, dodaj mak, 120 g cukru i 4 łyżki miodu i smaż, mieszając, tylko 5–7 min. Dłuższe smażenie wysusza mak. Ostudź, dodaj skórkę pomarańczową, bakalie, olejek i 1 całe jajko. Jeśli masa jest zwarta lub kruszy się, wmieszaj ok. 50 ml mleka albo śmietanki: ma się smarować jak gęsty krem. Tuż przed użyciem wmieszaj delikatnie 2 białka ubite na sztywno (KitchenAid, rózga).
+2. **Zmiel mak (KitchenAid, przystawka do mielenia):** zmiel mak 3 razy przez najdrobniejsze sitko, aż zrobi się z niego lepka, ciemna pasta bez widocznych całych ziarenek. Jeśli po trzecim razie mak jest wciąż grudkowaty i sypki, zmiel go jeszcze raz. Im drobniej, tym bardziej wilgotna i kleista masa.
+3. **Przygotuj masę:** na patelni roztop 70 g masła, dodaj mak, 120 g cukru i 4 łyżki miodu i smaż, mieszając, tylko 5–7 min. Dłuższe smażenie wysusza mak. Ostudź, dodaj skórkę pomarańczową, bakalie, olejek i 1 całe jajko. Jeśli masa jest zwarta lub kruszy się, wmieszaj ok. 50 ml mleka albo śmietanki: ma się smarować jak gęsty krem. **Test łyżki:** gotowa masa powinna kleić się do łyżki i nie spadać z niej, gdy ją odwrócisz. Jeśli się sypie, dodaj jeszcze trochę mleka lub masła. Tuż przed użyciem wmieszaj delikatnie 2 białka ubite na sztywno (KitchenAid, rózga).
 4. **Zrób rozczyn:** drożdże rozetrzyj z łyżką cukru i odrobiną ciepłego mleka (z puli ciasta), dodaj 2 łyżki mąki i odstaw na 15 min.
 5. **Zagnieć ciasto (KitchenAid, hak):** do misy daj mąkę, rozczyn, resztę ciepłego mleka, cukier, żółtka i sól. Wyrabiaj ok. 10 min (2 min na biegu 1, potem na biegu 2), na końcu dodaj stopniowo roztopione, przestudzone masło i wyrabiaj, aż się połączy. Przykryj i odstaw do podwojenia objętości, ok. 1 h.
 6. **Zwiń rolady:** podziel ciasto na 2 części, rozwałkuj na prostokąty grubości ok. 0,5 cm. Rozsmaruj mak cienko, zostawiając 2 cm brzegu, i zwiń bardzo ciasno, dociskając każdy obrót, żeby między warstwami nie było szczelin. Koniec ciasta i boki dobrze zlep. Zawiń każdą roladę luźno w papier do pieczenia (miejsce na wyrośnięcie), połóż na blasze i odstaw na 30 min. W tym czasie nagrzej piekarnik.
@@ -59,7 +59,8 @@ Drożdżowe ciasto i dużo soczystego maku, z miodem i skórką pomarańczową. 
 
 Pierwszy wypiek (pół porcji, wg wcześniejszej wersji: smażenie 10 min, 175°C, 40–45 min) wyszedł za suchy: masa makowa krucha i mało kleista, makowiec rozpadał się przy krojeniu, między warstwami były szczeliny, a skórka twarda. Przepis powyżej jest już poprawiony. Najważniejsze zmiany:
 
-- **Wilgotniejsza masa:** mak odcedzany krótko, nie do sucha; smażenie tylko 5–7 min; dodatkowo 1 całe jajko i ok. 50 ml mleka lub śmietanki. Masa ma się smarować jak gęsty krem, nie kruszyć.
+- **Wilgotniejsza masa:** mak odcedzany krótko, nie do sucha; smażenie tylko 5–7 min; dodatkowo 1 całe jajko i ok. 50 ml mleka lub śmietanki. Masa ma się smarować jak gęsty krem i kleić do łyżki, nie kruszyć.
+- **Drobniejsze mielenie:** w drugim wypieku masa była grudkowata, z widocznymi całymi ziarenkami. Mak trzeba mielić 3 razy na najdrobniejszym sitku, aż powstanie lepka, ciemna pasta.
 - **Ciasne zwijanie:** dociskaj każdy obrót i studź roladę zawiniętą w papier, żeby trzymała kształt.
 - **Krótsze pieczenie:** góra-dół, 170°C, 30–35 min zamiast 175°C, 40–45 min. Gdy wierzch się szybko rumieni, przykryj folią.
 - **Miękka skórka:** zaraz po upieczeniu posmaruj masłem lub miodem i studź w ściereczce.
