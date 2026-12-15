@@ -42,3 +42,4 @@ Przepisy uwzględniają ten sprzęt:
 - [Chałka maślana z tangzhong](przepisy/chalka-maslana-z-tangzhong/przepis.md)
 - [Zapiekanka pasterska (shepherd's pie)](przepisy/zapiekanka-pasterska/przepis.md)
 - [Wilgotny makowiec bez rodzynek](przepisy/wilgotny-makowiec/przepis.md)
+- [Minestrone (po francusku, z boczkiem)](przepisy/minestrone/przepis.md)
