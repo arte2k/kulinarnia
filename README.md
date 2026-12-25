@@ -40,5 +40,6 @@ Przepisy uwzględniają ten sprzęt:
 - [Racuchy drożdżowe](przepisy/racuchy-drozdzowe/przepis.md)
   - wykonania: [2026-12-02](przepisy/racuchy-drozdzowe/wykonania/2026-12-02/notatki.md)
 - [Chałka maślana z tangzhong](przepisy/chalka-maslana-z-tangzhong/przepis.md)
+  - wykonania: [2026-12-24](przepisy/chalka-maslana-z-tangzhong/wykonania/2026-12-24/notatki.md)
 - [Zapiekanka pasterska (shepherd's pie)](przepisy/zapiekanka-pasterska/przepis.md)
 - [Wilgotny makowiec bez rodzynek](przepisy/wilgotny-makowiec/przepis.md)
