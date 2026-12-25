@@ -35,7 +35,7 @@ Drożdżowe ciasto i dużo soczystego maku, z miodem i skórką pomarańczową. 
 3. **Przygotuj masę:** na patelni roztop 70 g masła, dodaj mak, 120 g cukru i 4 łyżki miodu i smaż, mieszając, tylko 5–7 min. Dłuższe smażenie wysusza mak. Ostudź, dodaj skórkę pomarańczową, bakalie, olejek i 1 całe jajko. Jeśli masa jest zwarta lub kruszy się, wmieszaj ok. 50 ml mleka albo śmietanki: ma się smarować jak gęsty krem. **Test łyżki:** gotowa masa powinna kleić się do łyżki i nie spadać z niej, gdy ją odwrócisz. Jeśli się sypie, dodaj jeszcze trochę mleka lub masła. Tuż przed użyciem wmieszaj delikatnie 2 białka ubite na sztywno (KitchenAid, rózga).
 4. **Zrób rozczyn:** drożdże rozetrzyj z łyżką cukru i odrobiną ciepłego mleka (z puli ciasta), dodaj 2 łyżki mąki i odstaw na 15 min.
 5. **Zagnieć ciasto (KitchenAid, hak):** do misy daj mąkę, rozczyn, resztę ciepłego mleka, cukier, żółtka i sól. Wyrabiaj ok. 10 min (2 min na biegu 1, potem na biegu 2), na końcu dodaj stopniowo roztopione, przestudzone masło i wyrabiaj, aż się połączy. Przykryj i odstaw do podwojenia objętości, ok. 1 h.
-6. **Zwiń rolady:** podziel ciasto na 2 części, rozwałkuj na prostokąty grubości ok. 0,5 cm. Rozsmaruj mak cienko, zostawiając 2 cm brzegu, i zwiń bardzo ciasno, dociskając każdy obrót, żeby między warstwami nie było szczelin. Koniec ciasta i boki dobrze zlep. Zawiń każdą roladę luźno w papier do pieczenia (miejsce na wyrośnięcie), połóż na blasze i odstaw na 30 min. W tym czasie nagrzej piekarnik.
+6. **Zwiń rolady:** podziel ciasto na 2 części, rozwałkuj na prostokąty grubości ok. 0,5 cm. Posmaruj ciasto bardzo cienko białkiem, które zostało z żółtek, żeby masa się do niego przykleiła. Rozsmaruj całkiem ostudzony mak cienko, zostawiając 2 cm brzegu, i zwiń bardzo ciasno, dociskając każdy obrót, żeby między warstwami nie było szczelin. Koniec ciasta i boki dobrze zlep. Zawiń każdą roladę luźno w papier do pieczenia (miejsce na wyrośnięcie), połóż na blasze i odstaw na 30 min. W tym czasie nagrzej piekarnik.
 7. **Upiecz:** środkowa półka, **grzanie góra-dół, 170°C, 30–35 min**. Sprawdzaj od 28. minuty: wierzch złoty, patyczek wbity w ciasto (nie w mak) suchy. Jeśli wierzch szybko się rumieni, przykryj go folią aluminiową. Papier chroni ciasto przed wysuszeniem. Nie przedłużaj pieczenia.
 8. **Zmiękcz skórkę:** zaraz po wyjęciu posmaruj gorącą roladę roztopionym masłem albo miodem i ostudź do końca zawiniętą w papier i ściereczkę. Skórka zmięknie, a rolada utrzyma kształt.
 9. **Polukruj:** całkiem wystudzoną polej gęstym lukrem lub posmaruj ciepłym miodem i posyp skórką pomarańczową. Lukier dodatkowo trzyma roladę w całości.
@@ -53,6 +53,10 @@ Drożdżowe ciasto i dużo soczystego maku, z miodem i skórką pomarańczową. 
 
 **Masa makowa:** 200 g maku, 300 ml mleka do parzenia, 60 g cukru, 2 łyżki miodu, 35 g masła, 1 białko, 1 całe jajko, ok. 30–50 ml mleka lub śmietanki (w razie potrzeby), 30 g skórki pomarańczowej, 25 g bakalii, ½ łyżeczki olejku. Smaż 5–7 min.
 
+**Sprawdzony wariant Artura (na 1 roladę):** do masy 40 g masła zamiast 35 g, 1 duża łyżeczka startej skórki z pomarańczy i 3 łyżki rumu. Rum to ok. 45 ml płynu, więc licz go zamiast mleka lub śmietanki, a nie dodatkowo. Dodaj go razem ze skórką do ostudzonej masy.
+
+**Żeby ciasto nie odchodziło od masy (do sprawdzenia przy następnym wypieku):** wmieszaj do masy 1–2 łyżki bułki tartej lub kaszy manny i posmaruj rozwałkowane ciasto cienko białkiem przed nałożeniem masy.
+
 **Pieczenie:** jedna rolada, góra-dół, 170°C, 30–35 min, sprawdzaj od 28. minuty. Mała rolada szybciej wysycha, więc 35 min to górna granica.
 
 ## Uwagi z wypieku (grudzień 2026)
@@ -64,6 +68,17 @@ Pierwszy wypiek (pół porcji, wg wcześniejszej wersji: smażenie 10 min, 175°
 - **Ciasne zwijanie:** dociskaj każdy obrót i studź roladę zawiniętą w papier, żeby trzymała kształt.
 - **Krótsze pieczenie:** góra-dół, 170°C, 30–35 min zamiast 175°C, 40–45 min. Gdy wierzch się szybko rumieni, przykryj folią.
 - **Miękka skórka:** zaraz po upieczeniu posmaruj masłem lub miodem i studź w ściereczce.
+
+### Wypiek świąteczny (23 grudnia 2026, 1 rolada)
+
+Smak bardzo dobry, ale makowiec się rozpada: ciasto odchodzi od masy. Zmiany w masie: 40 g masła, duża łyżeczka startej skórki z pomarańczy, 3 łyżki rumu.
+
+Prawdopodobna przyczyna: w piekarniku z mokrej masy (rum to dodatkowe 45 ml płynu) uchodzi para i odpycha ciasto, a potem masa osiada i zostaje szczelina. Na następny raz:
+
+- **Licz rum jako płyn** i nie dolewaj już mleka, chyba że masa nie przechodzi testu łyżki.
+- **Zwiąż masę:** 1–2 łyżki bułki tartej lub kaszy manny na roladę, potem 10 min odpoczynku przed dodaniem ubitego białka.
+- **Sklej warstwy:** posmaruj ciasto cienko białkiem, nakładaj masę całkiem ostudzoną, rozsmaruj ją cienko (ok. 0,5 cm) i zwijaj ciasno.
+- **Krój całkiem zimny**, najlepiej następnego dnia, ząbkowanym nożem, w plastry ok. 1,5–2 cm.
 
 ### Jak ratować
 
