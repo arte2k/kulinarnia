@@ -43,3 +43,4 @@ Przepisy uwzględniają ten sprzęt:
   - wykonania: [2026-12-24](przepisy/chalka-maslana-z-tangzhong/wykonania/2026-12-24/notatki.md)
 - [Zapiekanka pasterska (shepherd's pie)](przepisy/zapiekanka-pasterska/przepis.md)
 - [Wilgotny makowiec bez rodzynek](przepisy/wilgotny-makowiec/przepis.md)
+- [Minestrone (po francusku, z boczkiem)](przepisy/minestrone/przepis.md)
